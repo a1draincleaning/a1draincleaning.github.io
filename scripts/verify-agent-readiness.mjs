@@ -237,12 +237,28 @@ for (const route of retiredBathroomRoutes) {
     throw new Error('Retired bathroom URL does not redirect to the canonical Bathroom Drain Cleaning page: ' + route);
   }
 }
+for (const { from, to } of [
+  { from: '/iowa-drain-cleaning/', to: 'https://a-1drain.com/services/' },
+  { from: '/services/drain-cleaning/', to: 'https://a-1drain.com/services/' },
+]) {
+  const redirectPath = join(dist, from.slice(1, -1), 'index.html');
+  if (!existsSync(redirectPath)) throw new Error('Retired route is missing its redirect page: ' + from);
+  const redirectHtml = readFileSync(redirectPath, 'utf8');
+  if (!redirectHtml.includes('<meta http-equiv="refresh" content="0;url=' + to + '">') ||
+      !redirectHtml.includes('<link rel="canonical" href="' + to + '">') ||
+      !redirectHtml.includes('<meta name="robots" content="noindex,follow">')) {
+    throw new Error('Retired route does not redirect to its intended destination: ' + from);
+  }
+}
+
 const sitemap = readFileSync(join(dist, 'sitemap-0.xml'), 'utf8');
 if (!sitemap.includes('<urlset')) throw new Error('sitemap-0.xml is not a URL-set child sitemap.');
 const entries = [...sitemap.matchAll(/<url>([\s\S]*?)<\/url>/g)].map((match) => match[1]);
 for (const retiredUrl of [
   'https://a-1drain.com/services/shower-drain-cleaning/',
   'https://a-1drain.com/services/bathtub-drain-cleaning/',
+  'https://a-1drain.com/iowa-drain-cleaning/',
+  'https://a-1drain.com/services/drain-cleaning/',
 ]) {
   if (sitemap.includes(retiredUrl)) throw new Error('Retired bathroom URL remains in the canonical sitemap: ' + retiredUrl);
 }
@@ -294,7 +310,7 @@ for (const htmlPath of walkHtml(dist)) {
   const references = [...html.matchAll(/\b(?:href|src)=["']([^"']+)["']/gi)].map((match) => match[1]);
   for (const reference of references) {
     if (!reference || /^(?:#|mailto:|tel:|javascript:|data:)/i.test(reference)) continue;
-    if (reference.includes('/services/shower-drain-cleaning/') || reference.includes('/services/bathtub-drain-cleaning/')) {
+    if (reference.includes('/services/shower-drain-cleaning/') || reference.includes('/services/bathtub-drain-cleaning/') || reference.includes('/iowa-drain-cleaning/') || reference.includes('/services/drain-cleaning/')) {
       throw new Error('Generated HTML still links to a retired bathroom service URL: ' + reference);
     }
     let parsed;

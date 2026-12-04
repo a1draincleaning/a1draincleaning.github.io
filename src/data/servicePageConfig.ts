@@ -50,8 +50,8 @@ export const servicePageDescriptions: Record<string, string> = {
   'sewer-line-locating': 'Sewer line locating in Mason City and nearby communities to help identify underground drain and sewer line routes.',
   'emergency-drain-cleaning': 'Emergency drain cleaning for clogged toilets, sinks, tubs, showers, laundry drains, and floor drains in Mason City and nearby communities. Call A-1 Drain Cleaning.',
   'basement-floor-drains': 'Floor drain cleaning in Mason City and nearby communities. A-1 Drain Cleaning clears buildup and restrictions in accessible floor drains and connected drain lines.',
-  'main-drain-cleaning': 'Main drain line clogged or several drains backing up? A-1 Drain Cleaning cleans and unclogs house main drains in Mason City and nearby communities.',
-  'sewer-line-cleaning': 'Main sewer pipe clogged or several fixtures backing up? A-1 Drain Cleaning cleans and unclogs residential sewer lines in nearby communities.',
+  'main-drain-cleaning': 'Main drain cleaning for the shared building drain inside the house when several fixtures back up in Mason City and nearby communities. The private sewer lateral outside the house is a separate service.',
+  'sewer-line-cleaning': 'Private sewer lateral cleaning for the underground pipe from the house toward the public sewer main or septic system in Mason City and nearby communities.',
   'laundry-drains': 'Washing machine drain backing up or water flooding the basement? A-1 Drain Cleaning cleans and unclogs laundry and washer drain lines in nearby communities.',
   
   'tree-roots-in-sewer-line': 'Tree roots blocking a sewer pipe or causing repeat backups? A-1 Drain Cleaning removes tree roots from sewer lines in Mason City and nearby communities.',
