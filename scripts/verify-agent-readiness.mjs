@@ -236,7 +236,6 @@ for (const route of retiredBathroomRoutes) {
   }
 }
 for (const { from, to } of [
-  { from: '/iowa-drain-cleaning/', to: 'https://a-1drain.com/services/' },
   { from: '/services/drain-cleaning/', to: 'https://a-1drain.com/services/' },
 ]) {
   const redirectPath = join(dist, from.slice(1, -1), 'index.html');
@@ -249,13 +248,17 @@ for (const { from, to } of [
   }
 }
 
+const iowaAreaPage = readFileSync(join(dist, 'iowa-drain-cleaning', 'index.html'), 'utf8');
+if (!iowaAreaPage.includes('<link rel="canonical" href="https://a-1drain.com/iowa-drain-cleaning/"') || !iowaAreaPage.includes('<h1') || !iowaAreaPage.includes('Iowa Drain Cleaning Service Area')) {
+  throw new Error('Iowa Drain Cleaning service-area page is missing its canonical URL or intended page content.');
+}
+
 const sitemap = readFileSync(join(dist, 'sitemap-0.xml'), 'utf8');
 if (!sitemap.includes('<urlset')) throw new Error('sitemap-0.xml is not a URL-set child sitemap.');
 const entries = [...sitemap.matchAll(/<url>([\s\S]*?)<\/url>/g)].map((match) => match[1]);
 for (const retiredUrl of [
   'https://a-1drain.com/services/shower-drain-cleaning/',
   'https://a-1drain.com/services/bathtub-drain-cleaning/',
-  'https://a-1drain.com/iowa-drain-cleaning/',
   'https://a-1drain.com/services/drain-cleaning/',
 ]) {
   if (sitemap.includes(retiredUrl)) throw new Error('Retired bathroom URL remains in the canonical sitemap: ' + retiredUrl);
