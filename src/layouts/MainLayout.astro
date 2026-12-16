@@ -2,6 +2,7 @@
 import { SEO } from 'astro-seo';
 import { Schema } from 'astro-seo-schema';
 import { schemaServices } from '../data/schemaServices';
+import { services } from '../data/services';
 import { uniqueServiceAreaCities } from '../data/serviceAreaCities';
 import { business } from '../data/business';
 import '../styles/global.css';
@@ -23,7 +24,11 @@ const socialImage = new URL('/images/a1-main-sewer-drain-cleaning-mason-city.web
 const businessId = `${business.website}#business`;
 const websiteId = `${business.website}#website`;
 const serviceAreaId = `${business.website}#service-area`;
-const pageService = service ? schemaServices.find((item) => item.title === service.title) : undefined;
+const stormDrainService = services.find((item) => item.slug === 'storm-drain-cleaning');
+const pageServices = path === '/services/storm-drain-cleaning/' && stormDrainService
+  ? [...schemaServices, stormDrainService]
+  : schemaServices;
+const pageService = service ? pageServices.find((item) => item.title === service.title) : undefined;
 
 const serviceAreaAreas = [
   ...uniqueServiceAreaCities.map((item) => ({
@@ -128,7 +133,7 @@ const graph = [
       }
     }))
   }] : []),
-  ...schemaServices.map((item) => ({
+  ...pageServices.map((item) => ({
     '@type': 'Service',
     '@id': `${business.website}services/${item.slug}/#service`,
     name: item.title,
