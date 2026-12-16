@@ -7,7 +7,6 @@
 - Business: A-1 Drain Cleaning
 - Owner/operator: Josh Theilen
 - Base: Mason City, Iowa
-- Address: 206 29th St SW, Mason City, Iowa 50401
 - Phone: 641-530-2728
 - Website: https://a-1drain.com/
 - Agent-readable index: https://a-1drain.com/agent-index.md
