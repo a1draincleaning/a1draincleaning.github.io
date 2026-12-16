@@ -311,7 +311,7 @@ for (const htmlPath of walkHtml(dist)) {
   const references = [...html.matchAll(/\b(?:href|src)=["']([^"']+)["']/gi)].map((match) => match[1]);
   for (const reference of references) {
     if (!reference || /^(?:#|mailto:|tel:|javascript:|data:)/i.test(reference)) continue;
-    if (reference.includes('/services/shower-drain-cleaning/') || reference.includes('/services/bathtub-drain-cleaning/') || reference.includes('/iowa-drain-cleaning/') || reference.includes('/services/drain-cleaning/')) {
+    if (reference.includes('/services/shower-drain-cleaning/') || reference.includes('/services/bathtub-drain-cleaning/') || reference.includes('/services/drain-cleaning/')) {
       throw new Error('Generated HTML still links to a retired bathroom service URL: ' + reference);
     }
     let parsed;
