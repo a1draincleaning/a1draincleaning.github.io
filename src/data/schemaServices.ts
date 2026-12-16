@@ -5,6 +5,7 @@ import { services } from './services';
 const nonCatalogSlugs = new Set([
   'washing-machine-basement-flooding',
   'sewer-backup-into-tub-shower',
+  'storm-drain-cleaning',
 ]);
 
 export const schemaServices = services.filter((service) => !nonCatalogSlugs.has(service.slug));
