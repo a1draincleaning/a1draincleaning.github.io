@@ -39,7 +39,6 @@ For the fuller business and service summary, see [llms.txt](https://a-1drain.com
 - [Kitchen Drain Cleaning](https://a-1drain.com/services/kitchen-drains/)
 - [Bathroom Drain Cleaning](https://a-1drain.com/services/bathroom-drain-cleaning/)
 - [Roof Drain Cleaning](https://a-1drain.com/services/roof-drains/)
-- [Storm Drain Cleaning](https://a-1drain.com/services/storm-drain-cleaning/)
 - [Yard Drain Cleaning](https://a-1drain.com/services/yard-drain-cleaning/)
 - [Laundry/Washing Machine Drain Cleaning](https://a-1drain.com/services/laundry-drains/)
 - [Toilet Unclogging](https://a-1drain.com/services/toilet-clogs/)
