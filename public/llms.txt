@@ -7,7 +7,6 @@
 - Business: A-1 Drain Cleaning
 - Owner/operator: Josh Theilen
 - Base: Mason City, Iowa
-- Address: 206 29th St SW, Mason City, Iowa 50401
 - Phone: 641-530-2728
 - Website: https://a-1drain.com/
 - Agent-readable index: https://a-1drain.com/agent-index.md
@@ -29,7 +28,6 @@
 - [Kitchen Drain Cleaning](https://a-1drain.com/services/kitchen-drains/)
 - [Bathroom Drain Cleaning](https://a-1drain.com/services/bathroom-drain-cleaning/)
 - [Roof Drain Cleaning](https://a-1drain.com/services/roof-drains/)
-- [Storm Drain Cleaning](https://a-1drain.com/services/storm-drain-cleaning/)
 - [Yard Drain Cleaning](https://a-1drain.com/services/yard-drain-cleaning/)
 - [Laundry/Washing Machine Drain Cleaning](https://a-1drain.com/services/laundry-drains/)
 - [Toilet Unclogging](https://a-1drain.com/services/toilet-clogs/)
@@ -42,7 +40,7 @@
 
 ## Service distinctions
 
-Each item below is a distinct service. Bathroom Drain Cleaning covers bathroom sink, shower, and bathtub drains; kitchen, roof, storm, and yard drains remain separate services.
+Each item below is a distinct service. Bathroom Drain Cleaning covers bathroom sink, shower, and bathtub drains; kitchen, roof, and yard drains remain separate services.
 
 - Floor Drain Cleaning — separate from basement drain cleaning; a backup is a symptom, not the service name.
 - Basement Drain Cleaning.
@@ -62,8 +60,6 @@ Each item below is a distinct service. Bathroom Drain Cleaning covers bathroom s
 - Septic Line Cleaning.
 - Sump Pump Repair.
 - Garbage Disposal Repair and Installation.
-- Roof Drain Cleaning — separate from storm drain and yard drain cleaning.
-- Storm Drain Cleaning.
 - Yard Drain Cleaning.
 - Dishwasher Drain Service.
 

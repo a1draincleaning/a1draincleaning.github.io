@@ -49,7 +49,6 @@ if (!notFound.includes("window.location.pathname === '/drain-diagnosis'")) {
 const agentIndex = readFileSync(join(dist, 'agent-index.md'), 'utf8');
 for (const required of [
   'A-1 Drain Cleaning',
-  '206 29th St SW, Mason City, IA 50401',
   '641-530-2728',
   'https://a-1drain.com/sitemap-index.xml',
   'https://a-1drain.com/llms.txt',
