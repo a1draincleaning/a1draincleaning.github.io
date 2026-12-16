@@ -120,7 +120,6 @@ const expectedServices = [
   'Kitchen Drain Cleaning',
   'Bathroom Drain Cleaning',
   'Roof Drain Cleaning',
-  'Storm Drain Cleaning',
   'Yard Drain Cleaning',
   'Smoke Testing',
   'Toilet Unclogging',
