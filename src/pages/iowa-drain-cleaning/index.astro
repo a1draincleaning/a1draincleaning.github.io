@@ -1,0 +1,62 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import Header from '../../components/Header.astro';
+import ContactCTA from '../../components/ContactCTA.astro';
+import GoogleBusinessInfo from '../../components/GoogleBusinessInfo.astro';
+import Footer from '../../components/Footer.astro';
+
+const title = 'Iowa Drain Cleaning Service Area | A-1 Drain Cleaning';
+const description = 'A-1 Drain Cleaning is based in Mason City, Iowa, and serves the communities listed in its service-area directory. See coverage and local service pages. Call 641-530-2728.';
+---
+
+<MainLayout title={title} description={description} path="/iowa-drain-cleaning/">
+  <Header />
+  <main id="main">
+    <section class="bg-[#1A1A68] text-white">
+      <div class="container py-14 sm:py-18 lg:py-20">
+        <p class="text-sm font-black uppercase tracking-[0.2em] text-red-300">A-1 Drain Cleaning • Based in Mason City, Iowa</p>
+        <h1 class="mt-4 max-w-4xl text-5xl font-black leading-[.98] tracking-tight sm:text-6xl lg:text-7xl">Iowa Drain Cleaning Service Area</h1>
+        <p class="mt-6 max-w-3xl text-lg leading-8 text-slate-200 sm:text-xl">A-1 Drain Cleaning is based in Mason City and serves the Iowa communities listed in its service-area directory. This page explains where the business works. For the drain problem itself, use the service pages linked below.</p>
+        <a href="tel:+16415302728" class="mt-8 inline-block rounded-md bg-[#c52b34] px-7 py-4 text-center text-lg font-black text-white hover:bg-[#a82129]">CALL 641-530-2728</a>
+        <p class="mt-5 text-sm font-semibold text-slate-300">Drain and sewer service • 24/7 service</p>
+      </div>
+    </section>
+
+    <section class="bg-white py-14 sm:py-18" aria-labelledby="coverage-heading">
+      <div class="container">
+        <p class="text-sm font-black uppercase tracking-[0.2em] text-[#b4232b]">Where we work</p>
+        <h2 id="coverage-heading" class="mt-2 max-w-4xl text-3xl font-black tracking-tight text-slate-950 sm:text-4xl">Service coverage starts in Mason City</h2>
+        <p class="mt-5 max-w-3xl text-lg leading-8 text-slate-700">The service-area directory identifies the towns and communities A-1 serves. Coverage is based on that listed area—not a claim that A-1 travels to every location in Iowa. Check the directory for the communities included.</p>
+        <a href="/service-area/" class="mt-7 inline-flex rounded-md bg-[#1A1A68] px-6 py-3 font-black text-white hover:bg-slate-800">View service-area map and communities</a>
+      </div>
+    </section>
+
+    <section class="bg-slate-100 py-14 sm:py-18" aria-labelledby="service-links-heading">
+      <div class="container">
+        <p class="text-sm font-black uppercase tracking-[0.2em] text-[#b4232b]">Drain and sewer work</p>
+        <h2 id="service-links-heading" class="mt-2 max-w-4xl text-3xl font-black tracking-tight text-slate-950 sm:text-4xl">Choose the page for your drain problem</h2>
+        <p class="mt-5 max-w-3xl leading-7 text-slate-700">Each service page covers one type of drain or sewer work in detail. This Iowa service-area page stays focused on coverage rather than repeating those explanations.</p>
+        <ul class="mt-7 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <li><a class="block border border-slate-200 bg-white p-5 font-black text-slate-950 hover:border-[#b4232b]" href="/services/basement-floor-drains/">Floor Drain Cleaning</a></li>
+          <li><a class="block border border-slate-200 bg-white p-5 font-black text-slate-950 hover:border-[#b4232b]" href="/services/main-drain-cleaning/">Main Drain Cleaning</a></li>
+          <li><a class="block border border-slate-200 bg-white p-5 font-black text-slate-950 hover:border-[#b4232b]" href="/services/sewer-line-cleaning/">Sewer Line Cleaning</a></li>
+          <li><a class="block border border-slate-200 bg-white p-5 font-black text-slate-950 hover:border-[#b4232b]" href="/services/hydro-jetting/">Hydro Jetting</a></li>
+          <li><a class="block border border-slate-200 bg-white p-5 font-black text-slate-950 hover:border-[#b4232b]" href="/services/tree-roots-in-sewer-line/">Tree Roots in Sewer Lines</a></li>
+          <li><a class="block border border-slate-200 bg-white p-5 font-black text-slate-950 hover:border-[#b4232b]" href="/services/sewer-camera-inspection/">Drain and Sewer Camera Inspections</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="bg-white py-14 sm:py-18" aria-labelledby="local-pages-heading">
+      <div class="container">
+        <h2 id="local-pages-heading" class="text-3xl font-black tracking-tight text-slate-950 sm:text-4xl">Local service-area information</h2>
+        <p class="mt-4 max-w-3xl leading-7 text-slate-700">For location-specific information, use the individual city pages. Those pages—not this statewide coverage overview—are intended to answer searches about service in a particular town.</p>
+        <a href="/service-area/" class="mt-6 inline-flex font-black text-[#b4232b] underline decoration-2 underline-offset-4">Open the service-area directory →</a>
+      </div>
+    </section>
+
+    <ContactCTA showForm />
+    <GoogleBusinessInfo />
+  </main>
+  <Footer />
+</MainLayout>

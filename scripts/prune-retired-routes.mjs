@@ -16,7 +16,6 @@ const retiredRoutes = [
   { from: '/services/bathtub-drain-cleaning/', to: '/services/bathroom-drain-cleaning/' },
   { from: '/services/bathroom-shower-drains/', to: '/services/' },
   { from: '/services/roof-vent-drains/', to: '/services/roof-drains/' },
-  { from: '/iowa-drain-cleaning/', to: '/services/' },
   { from: '/services/drain-cleaning/', to: '/services/' }
 ];
 
