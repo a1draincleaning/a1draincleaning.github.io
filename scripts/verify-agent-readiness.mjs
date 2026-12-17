@@ -65,13 +65,23 @@ if (!llms.includes('https://a-1drain.com/agent-index.md')) {
   throw new Error('llms.txt does not link to the Markdown agent index.');
 }
 // Match the exact published labels in llms.txt so the index cannot drift.
-for (const required of [
+const approvedServices = [
   'Emergency Drain Cleaning',
+  'Main Drain Cleaning',
+  'Sewer Line Cleaning',
+  'Hydro Jetting',
+  'Tree Roots in Sewer Lines',
+  'Washing Machine / Laundry Drain Cleaning',
+  'Basement Floor Drain Cleaning',
+  'Kitchen Drain Cleaning',
+  'Bathroom Drain Cleaning',
   'Sewer Backup Emergency Service',
-  'Drain & Sewer Camera Inspections',
-  'Sewer Line Locating',
-]) {
-  if (!llms.includes(required)) throw new Error(`llms.txt is missing a core service: ${required}`);
+  'Smoke Testing',
+];
+for (const required of approvedServices) {
+  if (!llms.includes(required) || !agentIndex.includes(required)) {
+    throw new Error(`Agent reference files are missing an approved service: ${required}`);
+  }
 }
 
 const homepage = readFileSync(join(dist, 'index.html'), 'utf8');
@@ -105,31 +115,7 @@ if (!serviceAreaNode || !hasType(serviceAreaNode, 'Place') || !Array.isArray(ser
 }
 if (organization.areaServed?.['@id'] !== serviceAreaNode['@id']) throw new Error('Business areaServed does not reference the complete service-area directory.');
 
-const expectedServices = [
-  'Emergency Drain Cleaning',
-  'Main Drain Cleaning',
-  'Drain & Sewer Camera Inspections',
-  'Sewer Line Locating',
-  'Sewer Line Cleaning',
-  'Tree Root Removal and Cutting',
-  'Hydro Jetting',
-  'Floor Drain Cleaning',
-  'Basement Drain Cleaning',
-  'Garage Drain Cleaning',
-  'Utility Sink Drain Cleaning',
-  'Kitchen Drain Cleaning',
-  'Bathroom Drain Cleaning',
-  'Roof Drain Cleaning',
-  'Yard Drain Cleaning',
-  'Smoke Testing',
-  'Toilet Unclogging',
-  'Laundry/Washing Machine Drain Cleaning',
-  'Septic Line Cleaning',
-  'Sewer Backup Emergency Service',
-  'Dishwasher Drain Service',
-  'Garbage Disposal Repair and Installation',
-  'Sump Pump Repair',
-];
+const expectedServices = approvedServices;
 const homepageServiceNodes = graphNodes.filter((node) => hasType(node, 'Service'));
 const serviceIds = homepageServiceNodes.map((node) => node['@id']);
 if (new Set(serviceIds).size !== serviceIds.length) {
