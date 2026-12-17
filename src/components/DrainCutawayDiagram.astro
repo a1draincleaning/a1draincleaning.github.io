@@ -93,6 +93,12 @@ const locations = [
           <g class="route-highlight" data-route="main"><path d="M430 520H610V540H770" /></g>
           <g class="route-highlight" data-route="cleanout"><path d="M610 420V520H610V540H770" /></g>
           <text x="700" y="390" fill="#334155" font-size="12" font-weight="700" text-anchor="middle">OUTSIDE WALL</text>
+          <!-- Five linked hotspots overlay the preserved house cutaway. -->
+          <a href="/" aria-label="Basement Floor Drain"><circle class="cutaway-hotspot" cx="300" cy="415" r="17"/><text class="cutaway-hotspot-label" x="300" y="421">1</text></a>
+          <a href="/main-sewer-line-clog/" aria-label="Main Sewer Line Leaving the House"><circle class="cutaway-hotspot" cx="610" cy="540" r="17"/><text class="cutaway-hotspot-label" x="610" y="546">2</text></a>
+          <a href="/toilet-gurgling/" aria-label="Toilet and Main Stack"><circle class="cutaway-hotspot" cx="130" cy="207" r="17"/><text class="cutaway-hotspot-label" x="130" y="213">3</text></a>
+          <a href="/kitchen-drain-cleaning/" aria-label="Kitchen Sink and Trap"><circle class="cutaway-hotspot" cx="155" cy="343" r="17"/><text class="cutaway-hotspot-label" x="155" y="349">4</text></a>
+          <a href="/sewer-camera-inspection/" aria-label="Basement Cleanout"><circle class="cutaway-hotspot" cx="610" cy="420" r="17"/><text class="cutaway-hotspot-label" x="610" y="426">5</text></a>
         </svg>
         <figcaption class="px-2 pb-2 text-sm leading-6 text-slate-600"><span class="font-bold text-blue-800">Blue:</span> drain and waste stack. <span class="font-bold text-teal-700">Green:</span> vent. <span class="font-bold text-amber-700">Orange:</span> selected fixture route. Gray lines show fixture branches. Example layout: upstairs bathroom, main-floor kitchen, and basement laundry. Simplified teaching diagram—not a construction plan. Actual fixture locations, venting, pipe sizes, cleanout locations, and connections vary by house and local code. The private building sewer runs from the building drain toward the public sewer.</figcaption>
       </figure>
@@ -113,6 +119,9 @@ const locations = [
   </div>
   <style>
     .fixture-choice { text-decoration: none; }
+    .cutaway-hotspot { fill:#b4232b; stroke:#fff; stroke-width:4; cursor:pointer; }
+    .cutaway-hotspot-label { fill:#fff; font-size:14px; font-weight:900; text-anchor:middle; pointer-events:none; }
+    svg a:focus .cutaway-hotspot { stroke:#0f172a; stroke-width:6; }
     .route-highlight path { fill:none; stroke:#d97706; stroke-width:9; stroke-linecap:round; stroke-linejoin:round; opacity:0; transition:opacity .18s ease; }
     .route-highlight.is-active path { opacity:1; }
     .fixture-choice[aria-pressed="true"] { border-color:#1A1A68; background:#1A1A68; color:#fff; }
