@@ -24,7 +24,7 @@ const services = [
         <article class="h-full border border-slate-200 bg-white p-5 shadow-sm transition hover:border-[#1A1A68] hover:shadow-md">
           <h3 class="text-xl font-black text-[#1A1A68]">{service.name}</h3>
           <p class="mt-2 leading-7 text-slate-600">{service.description}</p>
-          <a href={service.href ?? `/services/${service.slug}/`} class="mt-4 inline-block font-black text-[#b4232b] underline underline-offset-4">View service details</a>
+          <a href={`/services/${service.slug}/`} class="mt-4 inline-block font-black text-[#b4232b] underline underline-offset-4">View service details</a>
         </article>
       ))}
     </div>
