@@ -39,28 +39,24 @@ const priorityCityContent: Record<string, {
   'mason-city': {
     lead: 'A-1 Drain Cleaning is based in Mason City and handles household drain stoppages, main drain backups, and sewer-line blockages for local homeowners and businesses.',
     localIntro: 'Describe whether the problem is limited to one sink, tub, or toilet, or whether several fixtures are affected. A single slow fixture can point to a nearby branch drain; multiple fixtures backing up together can indicate a restriction farther down the system.',
-    floorDrain: 'If wastewater rises through a basement floor drain, stop running water in the house as much as practical. Note whether the backup follows a toilet flush, shower, or washing-machine discharge, and share that pattern when you call.',
     faqQuestion: 'When should I call about a main drain backup in Mason City?',
     faqAnswer: 'Call when wastewater comes up through a floor drain, tub, or shower, or when several fixtures stop draining at once. Avoid repeatedly flushing or running water to test a line that is already backing up.'
   },
   'hampton': {
     lead: 'A-1 Drain Cleaning serves Hampton for clogged household drains, washing-machine drain problems, main drain cleaning, and sewer backups.',
     localIntro: 'The timing of the blockage can help narrow down the problem. A sink that drains slowly by itself is different from several fixtures acting up together, or a floor drain that rises when the washer empties or a toilet is flushed.',
-    floorDrain: 'If a floor drain backs up during laundry, stop the washer and limit other water use until the line is checked. A large discharge of water can reveal a restriction farther along the drain system.',
     faqQuestion: 'Why does a floor drain back up when the washing machine runs?',
     faqAnswer: 'The washer releases a large volume of water in a short time. If the drain line cannot carry it away, water may come up through a floor drain or another low opening. If multiple fixtures are involved, mention that when you call.'
   },
   'nora-springs': {
     lead: 'A-1 Drain Cleaning serves Nora Springs for stopped sinks and tubs, toilet drain problems, floor drain backups, and blocked main sewer lines.',
     localIntro: 'Pay attention to whether the trouble stays at one fixture or shows up elsewhere. Gurgling, water rising in a tub when a toilet is flushed, or more than one drain slowing down can point to a shared line rather than a single fixture.',
-    floorDrain: 'When dirty water comes up through a floor drain, stop using plumbing fixtures as much as practical until the cause is checked. If the home has no basement, a main-line backup may show up in a tub or shower instead.',
     faqQuestion: 'Can more than one slow drain point to a main-line problem?',
     faqAnswer: 'Yes. When several fixtures slow down or one fixture causes water to rise at another, the restriction may be in a shared branch or the main drain. Describe which fixtures are affected and when the symptoms occur.'
   },
   'rockwell': {
     lead: 'A-1 Drain Cleaning serves Rockwell for household drain clogs, laundry and floor drain backups, and main sewer-line blockages.',
     localIntro: 'When reporting a drain problem, note whether it began suddenly, keeps returning, or appears only when another fixture is used. A recurring clog may need the line checked beyond the fixture itself, especially when more than one drain is affected.',
-    floorDrain: 'If wastewater rises through a floor drain or tub, avoid running more water to see whether it drains. Stop laundry and other water use as much as practical, then explain whether the backup happens during flushing, showering, or draining the washer.',
     faqQuestion: 'What information helps diagnose a recurring drain clog?',
     faqAnswer: 'Tell us which fixture is affected, how often the clog returns, whether other drains gurgle or back up, and whether the problem follows laundry or toilet use. Those details help distinguish a local fixture blockage from a larger drain-line restriction.'
   },
@@ -70,7 +66,6 @@ const priorityCityContent: Record<string, {
     sourceUrl: 'https://clearlakesd.org/history/',
     lead: 'A-1 Drain Cleaning serves Clear Lake from Mason City, handling backed-up main drains, stopped household drains, and sewer problems that send wastewater back into the home.',
     localIntro: 'Start with the pattern: one slow kitchen or bathroom fixture often points to a local branch, while several fixtures slowing down together can indicate a restriction farther along the shared drain line. Tell us whether the trouble started suddenly, affects multiple fixtures, or returns after the drain seemed to clear.',
-    floorDrain: 'Clear Lake residents should mention if a backup appeared during or just after heavy rain. Wet-weather timing is useful context, but it does not by itself identify the cause. If wastewater is rising through a basement floor drain, limit water use in the house and call A-1 Drain Cleaning.',
     faqQuestion: 'Do you handle main drain backups in Clear Lake?',
     faqAnswer: 'Yes. A-1 Drain Cleaning handles main drain cleaning and sewer-line blockages. Tell us whether the backup is at a floor drain, toilet, tub, or shower and whether other fixtures are affected too.'
   },
@@ -80,7 +75,6 @@ const priorityCityContent: Record<string, {
     sourceUrl: 'https://www.cityofcharlescity.org/212/Sewer-Backups',
     lead: 'For Charles City homes with a slow drain, repeated clog, or wastewater coming back into the house, A-1 Drain Cleaning can clear household drains and main sewer lines.',
     localIntro: 'A key detail in Charles City is whether the trouble is isolated to one fixture or appears at several points in the house. If flushing a toilet makes a tub or floor drain gurgle or rise, stop testing the line with more water and describe exactly what happened when you call.',
-    floorDrain: 'If the basement floor drain rises when the washer empties or a toilet is flushed, treat it as a possible shared-line backup rather than just a washing-machine problem. Pause water use until the line can be checked.',
     faqQuestion: 'What if more than one drain is backing up in Charles City?',
     faqAnswer: 'It may indicate a restriction in a shared branch or the main drain. Tell us which fixtures are involved and whether the symptoms occur during toilet flushing, showering, or laundry. If wastewater is coming up, avoid adding more water until the cause is checked.'
   },
@@ -92,7 +86,6 @@ const priorityCityContent: Record<string, {
     sourceUrl2: 'https://codelibrary.amlegal.com/codes/forestcity/latest/forestcity_ia/0-0-0-3119',
     lead: 'A-1 Drain Cleaning helps Forest City property owners with individual clogged drains, main-line restrictions, and sewer backups affecting more than one fixture.',
     localIntro: 'In Forest City, be specific about what kind of water you are seeing. Wastewater rising through a floor drain is different from groundwater entering a basement or water discharged by a sump pump. For a drain problem, note whether it affects one fixture or whether flushing, laundry, or another fixture makes water rise somewhere else.',
-    floorDrain: 'If dirty wastewater comes up through a floor drain, stop using toilets, sinks, showers, and laundry appliances as much as practical. Forest City distinguishes sanitary sewage from stormwater and sump-pump discharge; identifying where the water is coming from helps point to the right next step.',
     faqQuestion: 'Can a floor drain backup mean the main sewer line is blocked?',
     faqAnswer: 'Yes. A floor drain is often one of the lowest openings in a basement, so wastewater may appear there when a downstream line is restricted. If the water is clear or appears to come from a sump pump instead, describe that difference when seeking help.'
   },
@@ -104,7 +97,6 @@ const priorityCityContent: Record<string, {
     sourceUrl2: 'https://garneriowa.org/city-government/announcements-notices/reminder-emergency-and-non-emergency-contact-information/',
     lead: 'Garner homeowners can call A-1 Drain Cleaning for a sink or tub that will not drain, laundry-line trouble, a blocked main drain, or wastewater backing up inside the house.',
     localIntro: 'For a Garner drain problem, note whether it is a slow fixture, a complete stoppage, or a backup that appears when another fixture runs. If a clog returns soon after cleaning, mention that history; a recurring problem may need a different approach from a one-time blockage.',
-    floorDrain: 'If the floor drain rises when the washing machine pumps out, stop the next load and limit other water use until the line is checked. The washer may be exposing a restriction downstream rather than causing the blockage itself. If nearby properties also report sewer trouble, contact the city about a possible public-system issue as well.',
     faqQuestion: 'Why does the floor drain back up when the washer drains?',
     faqAnswer: 'A washer pumps out a large volume quickly. If the shared drain line cannot carry that flow away, water may spill back through a floor drain or another low opening. Stop using the washer until the restriction is checked.'
   },
@@ -116,7 +108,6 @@ const priorityCityContent: Record<string, {
     sourceUrl2: 'https://www.northwoodia.org/docview.aspx?docid=46120',
     lead: 'A-1 Drain Cleaning serves Northwood with household drain cleaning, main-drain cleaning, and help when a sewer-line blockage sends wastewater back into the home.',
     localIntro: 'In Northwood, the first useful clues are how many fixtures are affected and what triggers the backup. A single slow sink is different from a toilet flush that makes a tub or floor drain rise. Also mention if a neighbor is experiencing a similar issue, since that can be useful when checking whether the problem is limited to one property.',
-    floorDrain: 'If dirty water comes up through a Northwood floor drain, reduce water use and keep people and pets away from the wastewater. In a home without a basement floor drain, a main-line blockage may show up as wastewater in a tub or shower instead.',
     faqQuestion: 'What should I do first when sewage comes up a floor drain?',
     faqAnswer: 'Limit water use, keep children and pets away from contaminated water, and call A-1 Drain Cleaning. Do not pour chemical drain cleaner into a line that is already backed up.'
   }
@@ -187,9 +178,6 @@ const nearbyCities = uniqueServiceAreaCities
           <h2 class="mt-2 text-4xl font-black tracking-tight text-slate-950 sm:text-5xl">Drain and sewer problems around {city.name}</h2>
           <p class="mt-6 text-lg leading-8 text-slate-700">
             {localContent?.localIntro ?? `A-1 Drain Cleaning handles the drain problems that can shut down a house: clogged sinks, showers, tubs and toilets, basement floor drains, washing machine drains, main drain blockages and sewer line backups. When several fixtures are affected at once, the restriction may be farther down the drain system.`}
-          </p>
-          <p class="mt-5 text-lg leading-8 text-slate-700">
-            {localContent?.floorDrain ?? 'Floor drain backups are especially important when wastewater is coming up through the drain. A washing machine can expose a restriction because it sends a large amount of water into the line quickly. In a house without a basement, a completely stopped main line may instead send wastewater into a bathtub or shower.'}
           </p>
         </article>
 

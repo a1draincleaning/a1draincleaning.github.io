@@ -52,7 +52,6 @@ const pageFaqs: Record<string, { question: string; answer: string }[]> = {
     { question: 'What if my shower or bathtub backs up when another fixture is used?', answer: 'If several fixtures are affected together, the restriction may be in a shared branch, main drain, or sewer line rather than at the tub or shower itself. Stop using water if wastewater is backing up and describe which fixtures are affected.' },
   ],
   'main-drain-cleaning': [
-    { question: 'Why does water come up through the basement floor drain?', answer: 'A restriction farther down a shared drain or main sewer line can stop wastewater from leaving the house. The low floor drain may become the place where it comes back up.' },
     { question: 'Can a washing machine reveal a main drain blockage?', answer: 'Yes. A washer releases a large amount of water in a short time. If the line cannot carry it away, water may rise in a standpipe or another connected drain.' },
     { question: 'Does drain cleaning fix a damaged sewer pipe?', answer: 'No. Cleaning can remove a blockage, including roots or accumulated material, but it does not repair a cracked, separated, or collapsed pipe. A recurring problem may need further investigation.' },
     { question: 'Should I keep using water while the drain is backing up?', answer: 'No. Stop using water where possible until the backup has been assessed. Additional water can send more wastewater toward the blockage and worsen the overflow.' },
@@ -126,9 +125,6 @@ const pageFaqs: Record<string, { question: string; answer: string }[]> = {
                 {service.signs.map((sign) => (<li class="border border-slate-200 bg-slate-50 p-4 font-semibold leading-7 text-slate-700">{sign}</li>))}
               </ul>
               <p class="mt-5 leading-8 text-slate-700">Tell us whether the problem is limited to one fixture or whether other drains are affected. Mention any water on the floor, sewage coming up through a low drain, or a toilet that is close to overflowing. Stop using the affected fixture while water is rising.</p>
-              <h2 class="mt-10 text-3xl font-black tracking-tight text-slate-950">A clogged fixture or a sewer backup?</h2>
-              <p class="mt-4 leading-8 text-slate-700">A single stopped sink, toilet, tub, or shower may be a fixture or branch-drain problem. Several fixtures backing up together, or wastewater coming up through a basement floor drain, can indicate a main drain or sewer-line problem. Those situations need to be described as a possible sewer backup when you call.</p>
-              <p class="mt-4 leading-8 text-slate-700">For wastewater backing up through several fixtures or a low drain, see <a href="/services/sewer-backup-emergency/" class="font-bold text-[#b4232b] underline underline-offset-4">emergency sewer backup service</a>, <a href="/services/basement-floor-drains/" class="font-bold text-[#b4232b] underline underline-offset-4">basement floor drain backups</a>, and <a href="/services/main-drain-cleaning/" class="font-bold text-[#b4232b] underline underline-offset-4">main drain cleaning</a>.</p>
               <h2 class="mt-10 text-3xl font-black tracking-tight text-slate-950">Emergency drain cleaning in Mason City and nearby communities</h2>
               <p class="mt-4 leading-8 text-slate-700">A-1 Drain Cleaning is based in Mason City, Iowa and serves Mason City and nearby communities. Call 641-530-2728 for current service availability. Explain the fixture, the symptoms, and whether the problem is getting worse.</p>
             </>
@@ -221,19 +217,6 @@ const pageFaqs: Record<string, { question: string; answer: string }[]> = {
               <p class="mt-5 leading-8 text-slate-700">We use drain-cleaning equipment to reach the restriction and open a path for wastewater to flow. The equipment and approach depend on the blockage, the pipe, and access to the line. Grease and accumulated waste, tree roots, and a damaged pipe are different problems; opening the line does not automatically repair damage in the pipe itself.</p>
               <p class="mt-4 leading-8 text-slate-700">If a blockage keeps returning or the condition of the underground line needs to be checked, a sewer camera inspection may help identify what is happening inside the pipe. It is not automatically needed for every drain cleaning.</p>
               <p class="mt-4 leading-8 text-slate-700">When you call, tell us which drains are affected, whether water is coming up anywhere, and whether the problem starts when a toilet is flushed or the washing machine drains. Those details help narrow down where the restriction may be.</p>
-
-              <section class="mt-10 border-l-4 border-[#b4232b] bg-slate-50 p-6" aria-labelledby="floor-drain-warning">
-                <h2 id="floor-drain-warning" class="text-2xl font-black tracking-tight text-slate-950">Sewage coming up through a floor drain?</h2>
-                <p class="mt-3 leading-7 text-slate-700">A basement floor drain is often where a main-line backup first becomes visible because it is low in the house. The blockage may be farther down a shared drain or the main sewer line—not necessarily in the floor drain itself. In a home without a basement, wastewater may back up into a bathtub or shower instead.</p>
-                <h3 class="mt-5 text-xl font-black tracking-tight text-slate-950">What to do now</h3>
-                <ul class="mt-3 list-disc space-y-2 pl-6 leading-7 text-slate-700">
-                  <li>Stop running water where possible. Do not run the washing machine, dishwasher, shower, or other fixtures while the backup is active.</li>
-                  <li>Keep children and pets away from sewage and avoid direct contact with wastewater.</li>
-                  <li>Do not enter standing water if electrical outlets or equipment may be affected.</li>
-                  <li>When you call, explain where the water is coming up and which fixtures were being used.</li>
-                </ul>
-                <p class="mt-4 leading-7 text-slate-700">Read more about <a href="/services/basement-floor-drains/" class="font-bold text-[#b4232b] underline underline-offset-4">basement floor drain backups</a> or <a href="/services/sewer-backup-into-tub-shower/" class="font-bold text-[#b4232b] underline underline-offset-4">sewer backups into a bathtub or shower</a>.</p>
-              </section>
 
               <h2 class="mt-10 text-3xl font-black tracking-tight text-slate-950">Main drain cleaning or sewer line cleaning?</h2>
               <p class="mt-5 leading-8 text-slate-700">Main drain cleaning addresses the shared building drain that receives wastewater from fixture branches and carries it toward the point where it exits the house. Sewer line cleaning addresses the private underground sewer lateral outside the house, carrying wastewater toward the public sewer main or septic system. The public sewer main is a separate municipal pipe. Cleaning can remove a blockage, but it does not repair a damaged pipe. Learn more about <a href="/services/sewer-line-cleaning/" class="font-bold text-[#b4232b] underline underline-offset-4">sewer line cleaning</a> and <a href="/services/tree-roots-in-sewer-line/" class="font-bold text-[#b4232b] underline underline-offset-4">tree roots in sewer lines</a>.</p>

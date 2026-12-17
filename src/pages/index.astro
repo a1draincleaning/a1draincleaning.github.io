@@ -16,10 +16,6 @@ const faqs = [
     answer: 'Stop using sinks, toilets, showers, and the washing machine until the cause is checked. When several fixtures back up together, the blockage may be in a shared drain or main sewer line. Keep children and pets away from wastewater and call A-1 Drain Cleaning at 641-530-2728.'
   },
   {
-    question: 'Why does my basement floor drain back up when I run the washing machine?',
-    answer: 'A washing machine discharges a large amount of water in a short time. If the laundry drain, a shared branch, or the main drain is restricted, water may come back up through a lower opening such as a basement floor drain. Stop running the washer and see the basement floor drain service page for more information.'
-  },
-  {
     question: 'Can a clogged main drain cause multiple fixtures to back up?',
     answer: 'Yes. The main building drain carries wastewater from multiple fixtures. A blockage in that shared line can cause more than one sink, tub, toilet, or floor drain to drain slowly or back up. The exact cause depends on the plumbing layout and where the restriction is located.'
   },
@@ -41,73 +37,18 @@ const faqs = [
 
     <ServicesGrid />
 
-    <section class="bg-slate-100 py-14 sm:py-18" aria-labelledby="drain-problems-heading">
-      <div class="container">
-        <p class="text-sm font-black uppercase tracking-[0.2em] text-[#b4232b]">Problems we clear</p>
-        <h2 id="drain-problems-heading" class="mt-2 max-w-4xl text-3xl font-black tracking-tight text-slate-950 sm:text-4xl">Common Drain Problems in Your Home</h2>
-        <p class="mt-4 max-w-3xl text-lg leading-8 text-slate-700">The fixture that shows the problem is not always where the blockage is located. Pay attention to which drains are affected and what happens when another fixture is used.</p>
-        <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          <article class="border border-slate-200 bg-white p-5">
-            <h3 class="text-xl font-black text-slate-950">Kitchen sink clogged</h3>
-            <p class="mt-2 leading-7 text-slate-600">Grease, food residue, and other material can restrict a kitchen sink drain. A single slow sink may have a local blockage.</p>
-            <a href="/services/kitchen-drains/" class="mt-3 inline-block font-bold text-[#b4232b] underline underline-offset-4">Kitchen drain cleaning</a>
-          </article>
-          <article class="border border-slate-200 bg-white p-5">
-            <h3 class="text-xl font-black text-slate-950">Bathroom drains running slowly</h3>
-            <p class="mt-2 leading-7 text-slate-600">Hair, soap residue, and everyday buildup can slow a bathroom sink, bathtub, or shower drain.</p>
-            <a href="/services/bathroom-drain-cleaning/" class="mt-3 inline-block font-bold text-[#b4232b] underline underline-offset-4">Bathroom drain cleaning</a>
-          </article>
-          <article class="border border-slate-200 bg-white p-5">
-            <h3 class="text-xl font-black text-slate-950">Toilets gurgling or backing up</h3>
-            <p class="mt-2 leading-7 text-slate-600">A toilet that bubbles, gurgles, or repeatedly clogs may be reacting to a restriction in its branch or a shared drain.</p>
-            <a href="/services/toilet-clogs/" class="mt-3 inline-block font-bold text-[#b4232b] underline underline-offset-4">Toilet unclogging</a>
-          </article>
-          <article class="border border-slate-200 bg-white p-5">
-            <h3 class="text-xl font-black text-slate-950">Multiple drains backing up together</h3>
-            <p class="mt-2 leading-7 text-slate-600">When more than one fixture is affected, the restriction may be farther down a shared branch or the main building drain.</p>
-            <a href="/services/main-drain-cleaning/" class="mt-3 inline-block font-bold text-[#b4232b] underline underline-offset-4">Main drain cleaning</a>
-          </article>
-          <article class="border border-slate-200 bg-white p-5">
-            <h3 class="text-xl font-black text-slate-950">Sewer backups</h3>
-            <p class="mt-2 leading-7 text-slate-600">Wastewater returning through a low drain, bathtub, or shower can indicate a blockage in the main drain or private sewer line.</p>
-            <a href="/services/sewer-backup-emergency/" class="mt-3 inline-block font-bold text-[#b4232b] underline underline-offset-4">Sewer backup emergency service</a>
-          </article>
-          <article class="border border-slate-200 bg-white p-5">
-            <h3 class="text-xl font-black text-slate-950">Basement floor drain backing up</h3>
-            <p class="mt-2 leading-7 text-slate-600">A floor drain may be where a restriction farther down the drain system first becomes visible. Stop using water if sewage is coming up.</p>
-            <a href="/services/basement-floor-drains/" class="mt-3 inline-block font-bold text-[#b4232b] underline underline-offset-4">Basement floor drain cleaning</a>
-          </article>
-          <article class="border border-slate-200 bg-white p-5">
-            <h3 class="text-xl font-black text-slate-950">Washer discharge causing a backup</h3>
-            <p class="mt-2 leading-7 text-slate-600">A washer pumps out water quickly. A restricted laundry drain or shared line can cause water to spill from the standpipe or rise through a nearby floor drain.</p>
-            <a href="/services/laundry-drains/" class="mt-3 inline-block font-bold text-[#b4232b] underline underline-offset-4">Washing machine and laundry drains</a>
-          </article>
-          <article class="border border-slate-200 bg-white p-5">
-            <h3 class="text-xl font-black text-slate-950">Recurring sewer line blockages</h3>
-            <p class="mt-2 leading-7 text-slate-600">Tree roots and buildup can restrict a sewer line and cause the same problem to return after cleaning.</p>
-            <a href="/services/tree-roots-in-sewer-line/" class="mt-3 inline-block font-bold text-[#b4232b] underline underline-offset-4">Tree roots in sewer lines</a>
-          </article>
-          <article class="border border-slate-200 bg-white p-5">
-            <h3 class="text-xl font-black text-slate-950">Sewer odors or hidden openings</h3>
-            <p class="mt-2 leading-7 text-slate-600">When the source of a recurring drain or sewer odor is unclear, smoke testing may help locate an opening or disconnected pipe.</p>
-            <a href="/services/smoke-testing/" class="mt-3 inline-block font-bold text-[#b4232b] underline underline-offset-4">Smoke testing</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <section class="bg-white py-14 sm:py-18" aria-labelledby="why-a1-heading">
       <div class="container grid gap-8 lg:grid-cols-[1.1fr_.9fr] lg:items-start">
         <article>
           <p class="text-sm font-black uppercase tracking-[0.2em] text-[#b4232b]">Local owner and operator</p>
           <h2 id="why-a1-heading" class="mt-2 text-3xl font-black tracking-tight text-slate-950 sm:text-4xl">Why Call A-1 Drain Cleaning?</h2>
-          <p class="mt-5 text-lg leading-8 text-slate-700">Josh Theilen is the owner and operator of A-1 Drain Cleaning. He has over 25 years of experience in drain and sewer cleaning. The business is based in Mason City, Iowa, and provides 24/7 service for drain and sewer problems.</p>
+          <p class="mt-5 text-lg leading-8 text-slate-700">A-1 Drain Cleaning is a locally operated drain and sewer cleaning business based in Mason City, Iowa. The work includes clearing clogged drains, cleaning main sewer lines, hydro jetting, and responding to urgent drain and sewer backups. 24/7 service is available.</p>
           <p class="mt-4 leading-8 text-slate-700">When you call, explain which fixture is affected, whether the water is slow or backing up, and whether other drains are involved. Those details help identify the type of drain or sewer problem that needs attention.</p>
           <a href="/about/" class="mt-5 inline-block font-black text-[#b4232b] underline underline-offset-4">More about A-1 Drain Cleaning</a>
         </article>
         <address class="not-italic border border-slate-200 bg-slate-50 p-6 sm:p-8">
           <h3 class="text-2xl font-black text-[#1A1A68]">A-1 Drain Cleaning</h3>
-          <p class="mt-3 leading-7 text-slate-700">Owner and operator: Josh Theilen<br />Based in Mason City, Iowa</p>
+          <p class="mt-3 leading-7 text-slate-700">Based in Mason City, Iowa</p>
           <p class="mt-4 font-black text-slate-950">24/7 service</p>
           <a href="tel:+16415302728" class="mt-4 inline-flex min-h-12 items-center rounded-md bg-[#b4232b] px-6 py-3 font-black text-white">CALL 641-530-2728</a>
         </address>
