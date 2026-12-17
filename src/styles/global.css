@@ -55,7 +55,7 @@ button {
 /* All phone-call CTAs are red sitewide. */
 .call-button {
   color: #fff !important;
-  background: #b4232b !important;
+  background: #A61B24 !important;
   border-radius: 0.65rem;
   font-family: 'Arial Black', Arial, Helvetica, sans-serif;
   font-weight: 900;
@@ -69,7 +69,7 @@ button {
 
 .call-button:focus-visible {
   color: #fff !important;
-  background: #b4232b !important;
+  background: #A61B24 !important;
   outline: 2px solid #1A1A68;
   outline-offset: 2px;
 }
@@ -87,7 +87,6 @@ button {
   }
 
   50% {
-    opacity: 0.82;
     transform: scale(1.045);
   }
 }
