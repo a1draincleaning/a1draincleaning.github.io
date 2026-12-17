@@ -9,7 +9,6 @@ import {
   servicePageTitles,
   servicePageDescriptions,
   relatedServiceSlugs,
-  floorDrainClusterSlugs,
   featuredServiceCitySlugs,
 } from '../../data/servicePageConfig';
 
@@ -60,28 +59,23 @@ const pageFaqs: Record<string, { question: string; answer: string }[]> = {
   'sewer-line-cleaning': [
     { question: 'How can I tell if the sewer line is blocked?', answer: 'Several fixtures backing up together, or wastewater rising at a low drain when water is used elsewhere, can point to a shared line or sewer-line restriction.' },
     { question: 'Will cleaning repair a damaged sewer pipe?', answer: 'No. Cleaning can remove material blocking the pipe, but a cracked, separated, or collapsed section may need repair.' },
-    { question: 'Do I need a camera inspection every time?', answer: 'No. A camera can be useful when the blockage returns or the pipe’s condition is uncertain. It is not automatically needed for every cleaning.' },
     { question: 'What should I do while sewage is backing up?', answer: 'Stop using water where possible, avoid contact with sewage, and keep people and pets away from the affected area until the backup is addressed.' },
   ],
   'tree-roots-in-sewer-line': [
     { question: 'Can tree roots get into a sewer pipe that is still draining?', answer: 'Yes. Roots can narrow the opening and catch waste before the pipe becomes completely blocked. Early symptoms may include a recurring slow drain or repeated backups.' },
     { question: 'Will tree roots return after removal?', answer: 'Removing tree roots can reopen the line, but it does not close the joint or repair the crack where roots entered. A damaged entry point can allow another root blockage to develop.' },
-    { question: 'How can I tell whether roots are the cause?', answer: 'Recurring blockages can raise suspicion, but symptoms alone do not confirm roots. A sewer camera inspection may help identify roots and show the visible condition of the pipe.' },
     { question: 'Does a sewer line always need to be replaced if roots get in?', answer: 'No. The next step depends on the amount of blockage and the condition of the pipe. Cleaning may restore flow; repair decisions depend on whether the pipe is damaged and how severe that damage is.' },
   ],
   'hydro-jetting': [
     { question: 'Does every clogged drain need hydro jetting?', answer: 'No. Many clogs can be cleaned with other equipment. Jetting is considered when the blockage and pipe conditions make it a suitable option.' },
     { question: 'Can hydro jetting remove tree roots?', answer: 'Roots may need to be removed with suitable tree root removal equipment. The best method depends on the root blockage and pipe condition; jetting is not a universal substitute for tree root removal.' },
     { question: 'Will hydro jetting repair a cracked or collapsed sewer pipe?', answer: 'No. Jetting is a cleaning method. A cracked, separated, or collapsed pipe may require repair rather than more cleaning.' },
-    { question: 'When might a camera inspection help?', answer: 'It may help when the blockage repeatedly returns or the condition of the line is uncertain and that information would affect the cleaning approach.' },
   ],
   'basement-floor-drains': [
     { question: 'Why does my basement floor drain back up when my kitchen sink drains?', answer: 'The kitchen sink and basement floor drain may connect to piping that eventually joins the same drain. If that connected piping is restricted, kitchen wastewater may back up through the lower floor drain.' },
     { question: 'Why does my basement drain back up when doing laundry?', answer: 'A washing machine releases a large volume of water quickly. A restricted drain line may not carry that discharge away, so water can rise through the basement floor drain.' },
     { question: 'Why does water come up through my basement floor drain when I flush the toilet?', answer: 'The toilet sends wastewater into the home drainage system. If connected piping or the main sewer line is blocked, wastewater may return through the basement floor drain. Stop flushing and stop using other water if a backup starts.' },
     { question: 'Can just the floor drain be clogged while other drains work?', answer: 'Yes. A blockage can be limited to the floor drain or its branch piping. If other fixtures work normally and do not trigger a backup, the problem may be local to that drain.' },
-    { question: 'What if my basement floor drain backs up again after cleaning?', answer: 'A repeat backup may mean the restriction is farther down connected piping, buildup has returned, roots are entering the sewer line, or the pipe has a damaged section. Cleaning does not repair damaged pipe. A camera inspection may help when the problem keeps returning.' },
-    { question: 'When might a sewer camera inspection be useful?', answer: 'A camera inspection may help when a blockage keeps returning or the cause is uncertain. It can show the condition of an accessible section of pipe, but it is not necessary for every clogged drain.' },
     { question: 'Does A-1 Drain Cleaning provide 24/7 basement drain service?', answer: 'Yes. A-1 Drain Cleaning provides 24/7 service. Call 641-530-2728 any time, day or night.' },
     { question: 'Should I keep using water if my basement floor drain is backing up?', answer: 'No. Stop using sinks, toilets, showers, the washing machine and other water fixtures until the backup has been addressed. Additional water entering the drain system can make the backup worse.' },
     { question: 'Why does my basement drain smell like sewer gas?', answer: 'A dry floor drain trap can allow sewer gas odors into the basement. A sewer smell does not always mean there is a blockage. If the odor continues or you also have drainage problems, have the drain checked.' },
@@ -340,7 +334,7 @@ const pageFaqs: Record<string, { question: string; answer: string }[]> = {
                 <h3 class="mt-6 text-xl font-black tracking-tight text-slate-950">Will tree roots return after removal?</h3>
                 <p class="mt-2 leading-8 text-slate-700">Removing tree roots can reopen the line, but it does not close the joint or repair the crack where roots entered. A damaged entry point can allow another root blockage to develop.</p>
                 <h3 class="mt-6 text-xl font-black tracking-tight text-slate-950">How can I tell whether roots are the cause?</h3>
-                <p class="mt-2 leading-8 text-slate-700">Recurring blockages can raise suspicion, but symptoms alone do not confirm roots. A sewer camera inspection may help identify roots and show the visible condition of the pipe.</p>
+                <p class="mt-2 leading-8 text-slate-700">Recurring blockages can raise suspicion, but symptoms alone do not confirm roots. Further assessment may be needed to determine whether roots or pipe damage are involved.</p>
                 <h3 class="mt-6 text-xl font-black tracking-tight text-slate-950">Does a sewer line always need to be replaced if roots get in?</h3>
                 <p class="mt-2 leading-8 text-slate-700">No. The next step depends on the amount of blockage and the condition of the pipe. Cleaning may restore flow; repair decisions depend on whether the pipe is damaged and how severe that damage is.</p>
               </section>
@@ -422,7 +416,7 @@ const pageFaqs: Record<string, { question: string; answer: string }[]> = {
                   <li><strong>Signs of buildup or tree roots:</strong> Whether the problem may involve accumulated material or root intrusion in the sewer line.</li>
                   <li><strong>Pipe condition:</strong> Whether recurring problems suggest a damaged or deteriorated section of pipe.</li>
                 </ul>
-                <p class="mt-4 leading-8 text-slate-700">A camera inspection may be useful when a blockage keeps returning or the cause is uncertain. It is not necessary for every clogged drain.</p>
+                <p class="mt-4 leading-8 text-slate-700">When a blockage keeps returning, further assessment may be needed to determine why it keeps happening.</p>
               </section>
 
               <section class="mt-10" aria-labelledby="common-basement-drain-causes">
@@ -441,7 +435,7 @@ const pageFaqs: Record<string, { question: string; answer: string }[]> = {
               <section class="mt-10" aria-labelledby="what-happens-when-you-call">
                 <h2 id="what-happens-when-you-call" class="text-3xl font-black tracking-tight text-slate-950">What Happens When You Call A-1 Drain Cleaning?</h2>
                 <p class="mt-4 leading-8 text-slate-700">Tell us which drain is affected and what happens before the backup starts. That information helps narrow down which part of the drain system may be involved.</p>
-                <p class="mt-3 leading-8 text-slate-700">We look at the symptoms, check the accessible drain and connected piping, and determine the appropriate way to address the blockage. If the problem keeps coming back, we can discuss whether a sewer camera inspection would help identify the cause.</p>
+                <p class="mt-3 leading-8 text-slate-700">We look at the symptoms, check the accessible drain and connected piping, and determine the appropriate way to address the blockage. If the problem keeps coming back, further assessment may be needed to identify the cause.</p>
                 <p class="mt-3 leading-8 text-slate-700">Cleaning can remove a blockage, but it does not repair a damaged pipe. If the pipe itself is damaged, that is a separate problem. The price depends on the blockage, the access available and the work needed; we can discuss the job after understanding the problem.</p>
               </section>
 
