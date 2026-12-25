@@ -35,18 +35,18 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-# AI training and dataset crawlers — public pages are accessible.
+# AI training and dataset crawlers — blocked.
 User-agent: GPTBot
-Allow: /
+Disallow: /
 
 User-agent: ClaudeBot
-Allow: /
+Disallow: /
 
 User-agent: Applebot-Extended
-Allow: /
+Disallow: /
 
 User-agent: CCBot
-Allow: /
+Disallow: /
 
 # SEO and site-audit crawlers.
 User-agent: ScrepyBot
