@@ -4,7 +4,7 @@ const { compact = false } = Astro.props;
 <header class="sticky top-0 z-40 border-b-2 border-[#1A1A68] bg-white">
   <div class="container">
     <div class={`flex flex-col ${compact ? 'gap-2 py-2' : 'gap-3 py-3 sm:py-4'} lg:grid lg:grid-cols-[1fr_auto] lg:items-center ${compact ? 'lg:gap-4' : 'lg:gap-6'}`}>
-      <a href="/" class={`flex ${compact ? 'min-h-10' : 'min-h-12'} shrink-0 flex-col items-center leading-none text-[#1A1A68] lg:items-center`} aria-label="A-1 Drain Cleaning home">
+      <a href="/" class={`flex ${compact ? 'min-h-10' : 'min-h-12'} shrink-0 flex-col items-center leading-none text-[#1A1A68] lg:items-center`}>
         <img src="/a1-logo.svg" alt="A-1 Drain Cleaning" width="768" height="256" fetchpriority="high" loading="eager" decoding="async" class={`block h-auto w-full ${compact ? 'max-w-[10rem] sm:max-w-[12rem]' : 'max-w-[14rem] sm:max-w-[17rem]'}`} />
         <span class={`brand-slab block text-center font-black uppercase tracking-[-0.05em] text-[#1A1A68] ${compact ? 'mt-1 text-2xl sm:text-3xl' : 'mt-2 text-5xl sm:text-6xl'}`}>DRAIN CLEANING</span>
         <span class={`brand-slab block text-center font-black uppercase tracking-[-0.03em] text-[#1A1A68] ${compact ? 'mt-1 text-sm sm:text-base' : 'mt-2 text-2xl sm:text-3xl'}`}>MASON CITY, IOWA</span>
