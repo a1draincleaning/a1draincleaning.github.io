@@ -35,13 +35,14 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-# AI training and dataset crawlers — blocked.
+# AI training and dataset crawlers.
 User-agent: GPTBot
-Disallow: /
+Allow: /
 
 User-agent: ClaudeBot
-Disallow: /
+Allow: /
 
+# Other training/dataset crawlers remain blocked.
 User-agent: Applebot-Extended
 Disallow: /
 
