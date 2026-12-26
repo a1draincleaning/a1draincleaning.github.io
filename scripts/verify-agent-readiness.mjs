@@ -19,10 +19,10 @@ const requiredRobotRules = [
   ['PerplexityBot', 'Allow: /'],
   ['Perplexity-User', 'Allow: /'],
   ['Google-Extended', 'Allow: /'],
-  ['GPTBot', 'Disallow: /'],
-  ['ClaudeBot', 'Disallow: /'],
-  ['Applebot-Extended', 'Disallow: /'],
-  ['CCBot', 'Disallow: /'],
+  ['GPTBot', 'Allow: /'],
+  ['ClaudeBot', 'Allow: /'],
+  ['Applebot-Extended', 'Allow: /'],
+  ['CCBot', 'Allow: /'],
 ];
 for (const [agent, rule] of requiredRobotRules) {
   const agentIndex = robotLines.indexOf('User-agent: ' + agent);
