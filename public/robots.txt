@@ -44,10 +44,10 @@ Allow: /
 
 # Other training/dataset crawlers remain blocked.
 User-agent: Applebot-Extended
-Disallow: /
+Allow: /
 
 User-agent: CCBot
-Disallow: /
+Allow: /
 
 # SEO and site-audit crawlers.
 User-agent: ScrepyBot
