@@ -17,6 +17,8 @@ export const servicePageTitles: Record<string, string> = {
   'laundry-drains': 'Washing Machine / Laundry Drain Cleaning | A-1 Drain Cleaning',
   'sewer-backup-emergency': 'Sewer Backup Emergency Service | A-1 Drain Cleaning',
   'smoke-testing': 'Smoke Testing | A-1 Drain Cleaning',
+  'roof-drains': 'Roof Drain Cleaning | A-1 Drain Cleaning',
+  'sewer-camera-inspection': 'Sewer Camera Inspection | A-1 Drain Cleaning',
 };
 
 export const servicePageDescriptions: Record<string, string> = {
@@ -31,6 +33,8 @@ export const servicePageDescriptions: Record<string, string> = {
   'laundry-drains': 'Washing machine and laundry drain cleaning for overflowing standpipes and laundry drains in Mason City and nearby communities.',
   'sewer-backup-emergency': 'Sewage coming up through a floor drain, tub, or toilet? A-1 Drain Cleaning provides 24/7 sewer backup service.',
   'smoke-testing': 'Smoke testing can help locate openings or disconnected piping in a drain or sewer system. Serving Mason City and nearby communities.',
+  'roof-drains': 'Roof drain cleaning for blocked roof drains and connected piping in Mason City and nearby communities.',
+  'sewer-camera-inspection': 'Sewer camera inspections to investigate recurring blockages and check accessible sewer pipe conditions in Mason City and nearby communities.',
 };
 
 export const relatedServiceSlugs: Record<string, string[]> = {
@@ -45,6 +49,8 @@ export const relatedServiceSlugs: Record<string, string[]> = {
   'laundry-drains': ['basement-floor-drains', 'main-drain-cleaning'],
   'sewer-backup-emergency': ['main-drain-cleaning', 'sewer-line-cleaning', 'basement-floor-drains'],
   'smoke-testing': ['main-drain-cleaning', 'sewer-line-cleaning'],
+  'roof-drains': ['main-drain-cleaning', 'sewer-line-cleaning'],
+  'sewer-camera-inspection': ['sewer-line-cleaning', 'tree-roots-in-sewer-line'],
 };
 
 export const featuredServiceCitySlugs = [
