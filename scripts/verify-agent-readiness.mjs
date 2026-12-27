@@ -69,14 +69,16 @@ const approvedServices = [
   'Emergency Drain Cleaning',
   'Main Drain Cleaning',
   'Sewer Line Cleaning',
-  'Hydro Jetting',
   'Tree Roots in Sewer Lines',
-  'Washing Machine / Laundry Drain Cleaning',
+  'Hydro Jetting',
   'Basement Floor Drain Cleaning',
   'Kitchen Drain Cleaning',
   'Bathroom Drain Cleaning',
-  'Sewer Backup Emergency Service',
   'Smoke Testing',
+  'Laundry/Washing Machine Drain Cleaning',
+  'Sewer Backup Emergency Service',
+  'Sewer Camera Inspection',
+  'Roof Drain Cleaning',
 ];
 for (const required of approvedServices) {
   if (!llms.includes(required) || !agentIndex.includes(required)) {
