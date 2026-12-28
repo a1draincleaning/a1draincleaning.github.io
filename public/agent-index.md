@@ -31,7 +31,7 @@ For the fuller business and service summary, see [llms.txt](https://a-1drain.com
 - [Hydro Jetting](https://a-1drain.com/services/hydro-jetting/)
 - [Tree Roots in Sewer Lines](https://a-1drain.com/services/tree-roots-in-sewer-line/)
 - [Washing Machine / Laundry Drain Cleaning](https://a-1drain.com/services/laundry-drains/)
-- [Basement Floor Drain Cleaning](https://a-1drain.com/services/basement-floor-drains/)
+- [Floor Drain Cleaning](https://a-1drain.com/services/basement-floor-drains/)
 - [Kitchen Drain Cleaning](https://a-1drain.com/services/kitchen-drains/)
 - [Bathroom Drain Cleaning](https://a-1drain.com/services/bathroom-drain-cleaning/)
 - [Sewer Backup Emergency Service](https://a-1drain.com/services/sewer-backup-emergency/)
