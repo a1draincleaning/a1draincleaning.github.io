@@ -1,10 +1,5 @@
 import { services } from './services';
 
-const laundryService = services.find((service) => service.slug === 'laundry-drains');
-if (laundryService) {
-  laundryService.title = 'Washing Machine / Laundry Drain Cleaning';
-}
-
 export const servicePageTitles: Record<string, string> = {
   'emergency-drain-cleaning': 'Emergency Drain Cleaning | A-1 Drain Cleaning',
   'main-drain-cleaning': 'Main Drain Cleaning | A-1 Drain Cleaning',
