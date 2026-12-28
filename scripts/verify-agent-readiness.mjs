@@ -64,25 +64,17 @@ if (llms !== readFileSync(join(dist, 'llms.md'), 'utf8')) throw new Error('llms.
 if (!llms.includes('https://a-1drain.com/agent-index.md')) {
   throw new Error('llms.txt does not link to the Markdown agent index.');
 }
-// Match the exact published labels in llms.txt so the index cannot drift.
-const approvedServices = [
-  'Emergency Drain Cleaning',
-  'Main Drain Cleaning',
-  'Sewer Line Cleaning',
-  'Tree Roots in Sewer Lines',
-  'Hydro Jetting',
-  'Basement Floor Drain Cleaning',
-  'Kitchen Drain Cleaning',
-  'Bathroom Drain Cleaning',
-  'Smoke Testing',
-  'Laundry/Washing Machine Drain Cleaning',
-  'Sewer Backup Emergency Service',
-  'Sewer Camera Inspection',
-  'Roof Drain Cleaning',
-];
-for (const required of approvedServices) {
-  if (!llms.includes(required) || !agentIndex.includes(required)) {
-    throw new Error(`Agent reference files are missing an approved service: ${required}`);
+// Read the approved service inventory from the same source used by JSON-LD.
+// This prevents a second, hand-maintained list from drifting out of sync.
+const serviceSource = readFileSync(join(process.cwd(), 'src', 'data', 'services.ts'), 'utf8');
+const approvedServices = [...serviceSource.matchAll(/\{\s*slug:\s*'([^']+)'\s*,\s*title:\s*'([^']+)'/g)]
+  .map((match) => ({ slug: match[1], title: match[2] }));
+if (!approvedServices.length || new Set(approvedServices.map((service) => service.slug)).size !== approvedServices.length) {
+  throw new Error('Could not read a unique approved service inventory from src/data/services.ts.');
+}
+for (const service of approvedServices) {
+  if (!llms.includes(service.title) || !agentIndex.includes(service.title)) {
+    throw new Error(`Agent reference files are missing an approved service: ${service.title}`);
   }
 }
 
@@ -127,20 +119,24 @@ if (homepageServiceNodes.length !== expectedServices.length) {
   throw new Error(`Homepage JSON-LD has ${homepageServiceNodes.length} Service entities; expected ${expectedServices.length}.`);
 }
 for (const required of expectedServices) {
-  if (!llms.includes(required) || !agentIndex.includes(required)) throw new Error(`AI reference files are missing the published service label: ${required}`);
-  const matches = homepageServiceNodes.filter((node) => node.name === required);
+  const expectedUrl = `https://a-1drain.com/services/${required.slug}/`;
+  const expectedId = `${expectedUrl}#service`;
+  const matches = homepageServiceNodes.filter((node) => node['@id'] === expectedId);
   if (matches.length !== 1) {
-    throw new Error(`Expected exactly one JSON-LD Service entity named "${required}", found ${matches.length}.`);
+    throw new Error(`Expected exactly one JSON-LD Service entity for ${expectedUrl}, found ${matches.length}.`);
   }
   const node = matches[0];
+  if (node.name !== required.title || node.serviceType !== required.title) {
+    throw new Error(`Service entity for ${expectedUrl} does not use the approved service title "${required.title}".`);
+  }
+  if (node.url !== expectedUrl) {
+    throw new Error(`Service "${required.title}" has a non-canonical service URL: ${node.url}`);
+  }
   if (node.provider?.['@id'] !== organization['@id']) {
-    throw new Error(`Service "${required}" does not reference the canonical A-1 Drain Cleaning provider.`);
+    throw new Error(`Service "${required.title}" does not reference the canonical A-1 Drain Cleaning provider.`);
   }
   if (node.areaServed?.['@id'] !== serviceAreaNode['@id']) {
-    throw new Error(`Service "${required}" does not reference the complete service-area directory.`);
-  }
-  if (!node.url?.startsWith('https://a-1drain.com/services/') || !node.url.endsWith('/')) {
-    throw new Error(`Service "${required}" has a non-canonical service URL.`);
+    throw new Error(`Service "${required.title}" does not reference the complete service-area directory.`);
   }
 }
 const servicePageTitles = new Set();
