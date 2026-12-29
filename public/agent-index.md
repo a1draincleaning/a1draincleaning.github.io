@@ -25,17 +25,20 @@ For the fuller business and service summary, see [llms.txt](https://a-1drain.com
 
 ## Published service pages
 
-- [Drain Cleaning / Emergency Drain Cleaning](https://a-1drain.com/services/emergency-drain-cleaning/)
+- [Emergency Drain Cleaning](https://a-1drain.com/services/emergency-drain-cleaning/)
 - [Main Drain Cleaning](https://a-1drain.com/services/main-drain-cleaning/)
 - [Sewer Line Cleaning](https://a-1drain.com/services/sewer-line-cleaning/)
-- [Hydro Jetting](https://a-1drain.com/services/hydro-jetting/)
 - [Tree Roots in Sewer Lines](https://a-1drain.com/services/tree-roots-in-sewer-line/)
-- [Washing Machine / Laundry Drain Cleaning](https://a-1drain.com/services/laundry-drains/)
+- [Hydro Jetting](https://a-1drain.com/services/hydro-jetting/)
 - [Basement Floor Drain Cleaning](https://a-1drain.com/services/basement-floor-drains/)
 - [Kitchen Drain Cleaning](https://a-1drain.com/services/kitchen-drains/)
 - [Bathroom Drain Cleaning](https://a-1drain.com/services/bathroom-drain-cleaning/)
-- [Sewer Backup Emergency Service](https://a-1drain.com/services/sewer-backup-emergency/)
 - [Smoke Testing](https://a-1drain.com/services/smoke-testing/)
+- [Laundry/Washing Machine Drain Cleaning](https://a-1drain.com/services/laundry-drains/)
+- [Sewer Backup Emergency Service](https://a-1drain.com/services/sewer-backup-emergency/)
+- [Sewer Camera Inspection](https://a-1drain.com/services/sewer-camera-inspection/)
+- [Roof Drain Cleaning](https://a-1drain.com/services/roof-drains/)
+
 ## Service-area pages
 
 - [Mason City, Iowa](https://a-1drain.com/mason-city-drain-cleaning/)

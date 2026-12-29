@@ -3,6 +3,7 @@ import MainLayout from '../../layouts/MainLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import ContactCTA from '../../components/ContactCTA.astro';
+import ClearLakeProblems from '../../components/ClearLakeProblems.astro';
 import { uniqueServiceAreaCities, type ServiceAreaCity } from '../../data/serviceAreaCities';
 import { builtServiceAreaCitySlugs } from '../../data/serviceAreaCityPages';
 
@@ -27,13 +28,19 @@ const priorityCityContent: Record<string, {
   lead: string;
   localIntro: string;
   floorDrain: string;
-  faqQuestion: string;
-  faqAnswer: string;
+  faqQuestion?: string;
+  faqAnswer?: string;
   infrastructureNote?: string;
   sourceLabel?: string;
   sourceUrl?: string;
   sourceLabel2?: string;
   sourceUrl2?: string;
+  // Optional per-city upgrades; pages without them keep the standard template.
+  title?: string;
+  description?: string;
+  articleHeading?: string;
+  faqs?: { question: string; answer: string }[];
+  infrastructureMore?: string;
 }> = {
   'mason-city': {
     lead: 'A-1 Drain Cleaning is based in Mason City and handles household drain stoppages, main drain backups, and sewer-line blockages for local homeowners and businesses.',
@@ -64,14 +71,26 @@ const priorityCityContent: Record<string, {
     faqAnswer: 'Tell us which fixture is affected, how often the clog returns, whether other drains gurgle or back up, and whether the problem follows laundry or toilet use. Those details help distinguish a local fixture blockage from a larger drain-line restriction.'
   },
   'clear-lake': {
-    infrastructureNote: 'Clear Lake’s sanitary district has documented that stormwater entering sanitary sewers can reduce available capacity during wet weather. If a backup happens during heavy rain, that timing is worth mentioning when the drain problem is checked—but it does not prove rain caused the backup.',
-    sourceLabel: 'Clear Lake Sanitary District history',
-    sourceUrl: 'https://clearlakesd.org/history/',
-    lead: 'A-1 Drain Cleaning serves Clear Lake from Mason City, handling backed-up main drains, stopped household drains, and sewer problems that send wastewater back into the home.',
-    localIntro: 'Start with the pattern: one slow kitchen or bathroom fixture often points to a local branch, while several fixtures slowing down together can indicate a restriction farther along the shared drain line. Tell us whether the trouble started suddenly, affects multiple fixtures, or returns after the drain seemed to clear.',
-    floorDrain: 'Clear Lake residents should mention if a backup appeared during or just after heavy rain. Wet-weather timing is useful context, but it does not by itself identify the cause. If wastewater is rising through a basement floor drain, limit water use in the house and call A-1 Drain Cleaning.',
-    faqQuestion: 'Do you handle main drain backups in Clear Lake?',
-    faqAnswer: 'Yes. A-1 Drain Cleaning handles main drain cleaning and sewer-line blockages. Tell us whether the backup is at a floor drain, toilet, tub, or shower and whether other fixtures are affected too.'
+    title: 'Drain Cleaning Clear Lake, IA | 24/7 | A-1 Drain Cleaning',
+    description: 'Basement drain backing up in Clear Lake, IA? A-1 Drain Cleaning handles main sewer line clogs, tree roots and laundry drains. 24/7: 641-530-2728.',
+    articleHeading: 'Drain and sewer line cleaning for Clear Lake homes',
+    infrastructureNote: 'The Clear Lake Sanitary District says the service pipe from a house to the sewer main in the street belongs to the property owner and is the homeowner’s responsibility. So when one home is backing up, that private line is one of the places that may need to be checked.',
+    infrastructureMore: 'The district also says heavy storms can push rainwater into the collection system and cause backups into homes, and that a sump pump discharging into the sanitary sewer is illegal. It says the district or your city public works department will inspect a sump pump connection free of charge. If a backup starts during heavy rain, mention the timing and contact the district or public works too. Rain alone does not prove where the problem is.',
+    sourceLabel: 'Clear Lake Sanitary District FAQ',
+    sourceUrl: 'https://clearlakesd.org/faq/',
+    sourceLabel2: 'Clear Lake Sanitary District history',
+    sourceUrl2: 'https://clearlakesd.org/history/',
+    lead: 'A-1 Drain Cleaning is a Mason City drain cleaner serving Clear Lake, Iowa. Call about a basement floor drain backup, a clogged main sewer line, tree roots, or a sink, tub, or washer drain that will not empty. Emergency drain cleaning and sewer backup service are available 24/7.',
+    localIntro: 'For drain cleaning in Clear Lake, start with the pattern. One slow kitchen or bathroom fixture often points to a clog in that branch, while several fixtures acting up together can mean a restriction farther along the shared drain line. Note whether the trouble started suddenly or keeps coming back after earlier cleaning.',
+    floorDrain: 'Basement drain backing up in Clear Lake? When you call A-1 Drain Cleaning at 641-530-2728, say which drain the water is coming from and what was running when it started.',
+    faqs: [
+      { question: 'What causes a basement floor drain to back up?', answer: 'Either the floor drain or its branch pipe is clogged, or water cannot get past a blockage farther down the main drain or sewer line. Debris, buildup, and tree roots are common causes. In wet weather, an overloaded sewer system can also push water back.' },
+      { question: 'Why does sewage come up through a basement drain?', answer: 'Wastewater that cannot leave the house backs up to the lowest opening it can reach, and in many basements that is the floor drain. A blocked main drain or sewer line is a common reason.' },
+      { question: 'Why do multiple drains stop working at once?', answer: 'Fixtures share pipe on the way out of the house. A blockage in that shared section affects every drain upstream of it, which is why a toilet, tub, and floor drain can act up together.' },
+      { question: 'How can I tell if the main sewer line is clogged?', answer: 'Watch for one fixture causing trouble at another: a toilet gurgles when the washer drains, a tub or shower fills after a flush, or the floor drain rises when water runs upstairs. Several slow drains at once is another sign.' },
+      { question: 'What should I stop using when sewage backs up?', answer: 'Stop flushing toilets and stop using sinks, showers, tubs, the washing machine, and the dishwasher. Do not pour chemical drain cleaner into the line. Keep people and pets away from the wastewater.' },
+      { question: 'When is professional drain cleaning necessary?', answer: 'Call when sewage is coming up, more than one drain is affected, a clog keeps returning, or a plunger does not restore normal flow. A backup that involves wastewater should not wait.' }
+    ]
   },
   'charles-city': {
     infrastructureNote: 'Charles City warns that Orangeburg pipe was installed in many residential areas around 1950–1970. Older private sewer laterals can also be cast iron, clay tile, or a combination of materials, so a home’s age alone does not identify the pipe. The city’s guidance distinguishes its public main from the homeowner’s private service line.',
@@ -121,15 +140,15 @@ const priorityCityContent: Record<string, {
   }
 };
 const localContent = priorityCityContent[city.slug];
-const title = city.slug === 'mason-city'
+const title = localContent?.title ?? (city.slug === 'mason-city'
   ? 'Mason City Drain & Sewer Services | A-1 Drain Cleaning'
-  : `Drain Cleaning in ${city.name}, Iowa | A-1 Drain Cleaning`;
-const description = localContent
+  : `Drain Cleaning in ${city.name}, Iowa | A-1 Drain Cleaning`);
+const description = localContent?.description ?? (localContent
   ? `A-1 Drain Cleaning serves ${city.name}, Iowa for clogged drains, floor drain backups, main drain cleaning and sewer-line blockages. Call 641-530-2728.`
-  : `A-1 Drain Cleaning serves ${city.name}, Iowa for drain cleaning, main drain and sewer line cleaning, floor drain backups, sewer backups and related drain problems. Call 641-530-2728.`;
+  : `A-1 Drain Cleaning serves ${city.name}, Iowa for drain cleaning, main drain and sewer line cleaning, floor drain backups, sewer backups and related drain problems. Call 641-530-2728.`);
 ---
 
-<MainLayout title={title} description={description} path={`/service-area/${city.slug}/`} city={city} breadcrumbLabel={city.name}>
+<MainLayout title={title} description={description} path={`/service-area/${city.slug}/`} city={city} breadcrumbLabel={city.name} faqs={localContent?.faqs}>
   <Header />
   <main id="main">
     <section class="bg-[#1A1A68] py-14 text-white sm:py-20 lg:py-24">
@@ -154,20 +173,36 @@ const description = localContent
       <div class="container grid gap-10 lg:grid-cols-[1.15fr_.85fr] lg:items-start">
         <article>
           <p class="text-sm font-black uppercase tracking-[0.2em] text-[#b4232b]">A-1 Drain Cleaning in {city.name}</p>
-          <h2 class="mt-2 text-4xl font-black tracking-tight text-slate-950 sm:text-5xl">Drain and sewer problems around {city.name}</h2>
+          <h2 class="mt-2 text-4xl font-black tracking-tight text-slate-950 sm:text-5xl">{localContent?.articleHeading ?? `Drain and sewer problems around ${city.name}`}</h2>
           <p class="mt-6 text-lg leading-8 text-slate-700">
             {localContent?.localIntro ?? `A-1 Drain Cleaning handles the drain problems that can shut down a house: clogged sinks, showers, tubs and toilets, basement floor drains, washing machine drains, main drain blockages and sewer line backups. When several fixtures are affected at once, the restriction may be farther down the drain system.`}
           </p>
           <p class="mt-5 text-lg leading-8 text-slate-700">
             {localContent?.floorDrain ?? 'Floor drain backups are especially important when wastewater is coming up through the drain. A washing machine can expose a restriction because it sends a large amount of water into the line quickly. In a house without a basement, a completely stopped main line may instead send wastewater into a bathtub or shower.'}
           </p>
+          {city.slug === 'clear-lake' && <ClearLakeProblems />}
         </article>
 
 
       </div>
     </section>
 
-    {localContent && (
+    {localContent?.faqs && (
+      <section class="bg-slate-100 py-12 sm:py-16">
+        <div class="container max-w-4xl">
+          <p class="text-sm font-black uppercase tracking-[0.2em] text-[#b4232b]">Drain backup questions</p>
+          <h2 class="mt-2 text-3xl font-black tracking-tight text-slate-950 sm:text-4xl">Clear Lake drain and sewer questions</h2>
+          {localContent.faqs.map(({ question, answer }) => (
+            <Fragment>
+              <h3 class="mt-8 text-2xl font-black text-slate-950">{question}</h3>
+              <p class="mt-4 text-lg leading-8 text-slate-700">{answer}</p>
+            </Fragment>
+          ))}
+        </div>
+      </section>
+    )}
+
+    {localContent && !localContent.faqs && (
       <section class="bg-slate-100 py-12 sm:py-16">
         <div class="container max-w-4xl">
           <p class="text-sm font-black uppercase tracking-[0.2em] text-[#b4232b]">Drain backup questions</p>
@@ -182,6 +217,7 @@ const description = localContent
         <div class="container max-w-4xl border-l-4 border-[#1A1A68] pl-5 sm:pl-7">
           <p class="text-sm font-black uppercase tracking-[0.2em] text-[#b4232b]">Local sewer information</p>
           <p class="mt-3 text-lg leading-8 text-slate-700">{localContent.infrastructureNote}</p>
+          {localContent.infrastructureMore && <p class="mt-3 text-lg leading-8 text-slate-700">{localContent.infrastructureMore}</p>}
           {localContent.sourceUrl && localContent.sourceLabel && <p class="mt-3 text-sm leading-6 text-slate-600">Source: <a href={localContent.sourceUrl} target="_blank" rel="noopener noreferrer" class="font-bold text-[#1A1A68] underline underline-offset-4">{localContent.sourceLabel}</a>{localContent.sourceUrl2 && localContent.sourceLabel2 && <span>; <a href={localContent.sourceUrl2} target="_blank" rel="noopener noreferrer" class="font-bold text-[#1A1A68] underline underline-offset-4">{localContent.sourceLabel2}</a></span>}.</p>}
         </div>
       </section>
