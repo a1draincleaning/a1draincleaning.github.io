@@ -22,7 +22,7 @@ Keep distinct drain services separate. Do not turn symptom pages into service of
 
 ## Contact form
 
-The contact form is in `src/components/ContactCTA.astro` and posts through FormSubmit.co. Form delivery depends on the recipient address being verified with FormSubmit; test the form before relying on it for customer leads.
+The contact form is in `src/components/ContactCTA.astro` and posts through Web3Forms, as does the form in `src/pages/drain-diagnosis.astro`. The Web3Forms access key in those files is public by design and determines which inbox receives requests; test the form before relying on it for customer leads.
 
 ## Custom domain
 
